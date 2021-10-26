@@ -42,8 +42,11 @@ PERSONA PHOTO|QUOTATION|NAME|AGE|GENDER|LOCATION|OCCUPATION|JOB TITLE|HIGHEST LE
 # Meeting Reports
 ![223299713631523632.jpg](https://i.loli.net/2021/10/17/azjbhnONr6IimqF.jpg)
 ## Gantt Chart
-
 [Gantt Chart](https://ufile.io/bmgsghqf)
+
+## [risk register](https://ufile.io/ujl4b2tn)
+
+
 
 
 
