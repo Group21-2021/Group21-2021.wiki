@@ -45,7 +45,7 @@ PERSONA PHOTO|QUOTATION|NAME|AGE|GENDER|LOCATION|OCCUPATION|JOB TITLE|HIGHEST LE
 [Gantt Chart](https://ufile.io/bmgsghqf)
 
 ## [risk register](https://ufile.io/ujl4b2tn)
-
+[risk register](https://github.com/Group21-2021/Group21-2021/blob/main/Group21%20risk%20register.docx)
 
 
 
