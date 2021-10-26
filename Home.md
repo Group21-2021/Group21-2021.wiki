@@ -45,7 +45,6 @@ PERSONA PHOTO|QUOTATION|NAME|AGE|GENDER|LOCATION|OCCUPATION|JOB TITLE|HIGHEST LE
 [Gantt Chart](https://ufile.io/bmgsghqf)
 
 ## [risk register](https://ufile.io/ujl4b2tn)
-[risk register](https://ufile.io/ujl4b2tn)
 
 
 
